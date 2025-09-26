@@ -21,7 +21,9 @@
       "Bash(git branch:*)",
       "Bash(git push:*)",
       "mcp__github-server__push_files",
-      "mcp__github-server__create_or_update_file"
+      "mcp__github-server__create_or_update_file",
+      "Bash(git remote set-url:*)",
+      "Bash(cat:*)"
     ],
     "deny": [],
     "ask": []
